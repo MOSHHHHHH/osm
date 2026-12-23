@@ -7341,5 +7341,12 @@
     "url": "https://github.com/MOSHHHHHH/osm/releases/download/osmand-maps/World_basemap_mini_2.obf",
     "zip-osm-file": false,
     "originalZipUrl": "https://download.osmand.net/download?standard=yes&file=World_basemap_mini_2.obf.zip"
+  },
+  {
+    "fileName": "Gibraltar_europe_2.obf",
+    "updatedDate": "2026-12-01",
+    "url": "https://download.osmand.net/download?standard=yes&file=Gibraltar_europe_2.obf.zip",
+    "zip-osm-file": true,
+    "originalZipUrl": "https://download.osmand.net/download?standard=yes&file=Gibraltar_europe_2.obf.zip"
   }
 ]
