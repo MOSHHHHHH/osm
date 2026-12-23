@@ -18784,5 +18784,15 @@
       }
     ],
     "emoji": "🌐"
+  },
+  {
+    "fileName": "Gibraltar_europe_2.obf",
+    "geo": [
+      {
+        "en": "Europe",
+        "he": "אירופה"
+      }
+    ],
+    "emoji": "🗂️"
   }
 ]
